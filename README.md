@@ -55,54 +55,54 @@ The global **Direct Deposit Payroll Software** market is valued at approximately
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
-- **[Hyperswitch (Juspay)](https://github.com/juspay/hyperswitch)** <a href="https://github.com/juspay/hyperswitch/stargazers"><img src="https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Hyperswitch (Juspay)](https://github.com/juspay/hyperswitch)** <a href="https://github.com/juspay/hyperswitch/stargazers"><img src="https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white" alt="GitHub_Stars"/></a>  
   Fast, modular open-source payments switch written in Rust providing unified payout APIs, smart payment routing, and reconciliation across global payment processors.
 
-- **[Metabase](https://github.com/metabase/metabase)** <a href="https://github.com/metabase/metabase/stargazers"><img src="https://img.shields.io/github/stars/metabase/metabase?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Metabase](https://github.com/metabase/metabase)** <a href="https://github.com/metabase/metabase/stargazers"><img src="https://img.shields.io/github/stars/metabase/metabase?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source BI and analytics platform used by finance and payroll operations teams to audit payout batches, tax liabilities, and reconciliation exceptions.
 
-- **[TigerBeetle](https://github.com/tigerbeetle/tigerbeetle)** <a href="https://github.com/tigerbeetle/tigerbeetle/stargazers"><img src="https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white" alt="GitHub stars"/></a>  
+- **[TigerBeetle](https://github.com/tigerbeetle/tigerbeetle)** <a href="https://github.com/tigerbeetle/tigerbeetle/stargazers"><img src="https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white" alt="GitHub_Stars"/></a>  
   Mission-critical, distributed financial accounting database engineered in Zig for ultra-high-throughput, strictly serializable double-entry debit/credit transfers and ledger integrity.
 
-- **[Temporal](https://github.com/temporalio/temporal)** <a href="https://github.com/temporalio/temporal/stargazers"><img src="https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Temporal](https://github.com/temporalio/temporal)** <a href="https://github.com/temporalio/temporal/stargazers"><img src="https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white" alt="GitHub_Stars"/></a>  
   Durable execution workflow engine widely used in modern fintech and payroll platforms to guarantee idempotent, exactly-once multi-step payout sagas.
 
-- **[Akaunting](https://github.com/akaunting/akaunting)** <a href="https://github.com/akaunting/akaunting/stargazers"><img src="https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Akaunting](https://github.com/akaunting/akaunting)** <a href="https://github.com/akaunting/akaunting/stargazers"><img src="https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white" alt="GitHub_Stars"/></a>  
   Free, self-hosted open-source accounting platform supporting employee wage tracking, vendor payments, bank feeds, and financial reporting.
 
-- **[Kill Bill](https://github.com/killbill/killbill)** <a href="https://github.com/killbill/killbill/stargazers"><img src="https://img.shields.io/github/stars/killbill/killbill?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Kill Bill](https://github.com/killbill/killbill)** <a href="https://github.com/killbill/killbill/stargazers"><img src="https://img.shields.io/github/stars/killbill/killbill?style=social&color=white" alt="GitHub_Stars"/></a>  
   Battle-tested open-source billing and payments platform supporting automated payment runs, plugin-based bank/gateway connectors, and double-entry ledger integrations.
 
-- **[OpenBao](https://github.com/openbao/openbao)** <a href="https://github.com/openbao/openbao/stargazers"><img src="https://img.shields.io/github/stars/openbao/openbao?style=social&color=white" alt="GitHub stars"/></a>  
+- **[OpenBao](https://github.com/openbao/openbao)** <a href="https://github.com/openbao/openbao/stargazers"><img src="https://img.shields.io/github/stars/openbao/openbao?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source secrets and encryption engine used to tokenize sensitive employee bank routing/account numbers and sign bank SFTP/API payloads.
 
-- **[Apache Fineract](https://github.com/apache/fineract)** <a href="https://github.com/apache/fineract/stargazers"><img src="https://img.shields.io/github/stars/apache/fineract/stargazers?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Apache Fineract](https://github.com/apache/fineract)** <a href="https://github.com/apache/fineract/stargazers"><img src="https://img.shields.io/github/stars/apache/fineract/stargazers?style=social&color=white" alt="GitHub_Stars"/></a>  
   Enterprise-grade open-source core banking platform offering deposit accounts, automated batch payment disbursements, double-entry accounting, and multi-currency ledgering.
 
-- **[Formance Ledger](https://github.com/formancehq/ledger)** <a href="https://github.com/formancehq/ledger/stargazers"><img src="https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Formance Ledger](https://github.com/formancehq/ledger)** <a href="https://github.com/formancehq/ledger/stargazers"><img src="https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white" alt="GitHub_Stars"/></a>  
   Programmable, open-source double-entry financial ledger and payment orchestration engine written in Go for tracking multi-currency balances, payroll holds, and payout settlements.
 
-- **[Moov ACH](https://github.com/moov-io/ach)** <a href="https://github.com/moov-io/ach/stargazers"><img src="https://img.shields.io/github/stars/moov-io/ach?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Moov ACH](https://github.com/moov-io/ach)** <a href="https://github.com/moov-io/ach/stargazers"><img src="https://img.shields.io/github/stars/moov-io/ach?style=social&color=white" alt="GitHub_Stars"/></a>  
   Go library and HTTP server for reading, writing, and validating NACHA-compliant ACH files—heavily used for U.S. payroll and direct deposit processing.
 
-- **[Blnk](https://github.com/blnkfinance/blnk)** <a href="https://github.com/blnkfinance/blnk/stargazers"><img src="https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Blnk](https://github.com/blnkfinance/blnk)** <a href="https://github.com/blnkfinance/blnk/stargazers"><img src="https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source financial ledger backend built in Go providing double-entry accounting, escrow/holding balances, reconciliation, and webhook notifications for fintech and payroll apps.
 
-- **[Mojaloop](https://github.com/mojaloop/mojaloop)** <a href="https://github.com/mojaloop/mojaloop/stargazers"><img src="https://img.shields.io/github/stars/mojaloop/mojaloop?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Mojaloop](https://github.com/mojaloop/mojaloop)** <a href="https://github.com/mojaloop/mojaloop/stargazers"><img src="https://img.shields.io/github/stars/mojaloop/mojaloop?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source real-time interoperable payment switch designed for instant push-payment clearing, settlement, and financial inclusion across banks and mobile money providers.
 
-- **[Prowide ISO 20022](https://github.com/prowide/prowide-iso20022)** <a href="https://github.com/prowide/prowide-iso20022/stargazers"><img src="https://img.shields.io/github/stars/prowide/prowide-iso20022?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Prowide ISO 20022](https://github.com/prowide/prowide-iso20022)** <a href="https://github.com/prowide/prowide-iso20022/stargazers"><img src="https://img.shields.io/github/stars/prowide/prowide-iso20022?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source Java framework for parsing, building, and validating SWIFT MT and ISO 20022 MX bank transfer messages.
 
-- **[PayrollEngine](https://github.com/Payroll-Engine/PayrollEngine)** <a href="https://github.com/Payroll-Engine/PayrollEngine/stargazers"><img src="https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social&color=white" alt="GitHub stars"/></a>  
+- **[PayrollEngine](https://github.com/Payroll-Engine/PayrollEngine)** <a href="https://github.com/Payroll-Engine/PayrollEngine/stargazers"><img src="https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social&color=white" alt="GitHub_Stars"/></a>  
   Extensible, open-source payroll calculation engine built in C#/.NET supporting country-agnostic wage rules, progressive tax brackets, retro-pay, and audit trails.
 
-- **[Moov ISO 20022](https://github.com/moov-io/iso20022)** <a href="https://github.com/moov-io/iso20022/stargazers"><img src="https://img.shields.io/github/stars/moov-io/iso20022?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Moov ISO 20022](https://github.com/moov-io/iso20022)** <a href="https://github.com/moov-io/iso20022/stargazers"><img src="https://img.shields.io/github/stars/moov-io/iso20022?style=social&color=white" alt="GitHub_Stars"/></a>  
   Go library and API for reading, writing, and validating ISO 20022 financial messages (`pain`, `pacs`, `camt`).
 
-- **[pain001](https://github.com/sebastienrousseau/pain001)** <a href="https://github.com/sebastienrousseau/pain001/stargazers"><img src="https://img.shields.io/github/stars/sebastienrousseau/pain001?style=social&color=white" alt="GitHub stars"/></a>  
+- **[pain001](https://github.com/sebastienrousseau/pain001)** <a href="https://github.com/sebastienrousseau/pain001/stargazers"><img src="https://img.shields.io/github/stars/sebastienrousseau/pain001?style=social&color=white" alt="GitHub_Stars"/></a>  
   Python library for generating and validating ISO 20022 payment initiation files (`pain.001`, `pain.008`) from CSV, JSON, or SQLite for modern global bank transfers.
 
 ---
